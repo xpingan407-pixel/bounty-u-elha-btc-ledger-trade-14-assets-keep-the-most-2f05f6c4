@@ -4,11 +4,11 @@
  * Exits at a 2% stop, 10% take-profit, or a 1% break below that mean.
  */
 const TREND_STEPS = 24;
-const DIP_STEPS = 4;
+const DIP_STEPS = 6;
 const DIP_PCT = 0.4;
-const STOP_PCT = 2;
+const STOP_PCT = 3;
 const TAKE_PCT = 10;
-const BREAK_PCT = 1;
+const BREAK_PCT = 3;
 
 type AssetState = {
   closes: bigint[];
